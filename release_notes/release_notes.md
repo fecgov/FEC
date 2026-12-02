@@ -1,3 +1,17 @@
+# December 1, 2026 (Sprint 33.5)
+## Added
+- **API:** Added “Independent Expenditures” as a subject category in MUR case filters and details.
+
+## Changed
+- **CMS:** Fixed rulemaking search widget so searches by keyword will load without a server error.
+- **API:** Fixed enforcement searches so citation filters work together with case number, subject, respondent, and penalty filters. 
+
+## Under the hood
+- **API:** Added database fields for report exclusions, notes, and creation dates to support the Reports Analysis Division’s work.
+- **API:** Updated Werkzeug to version 3.1.9
+- **API:** Updated legal search tests and setup instructions for OpenSearch 3.7 and Java 21 or later. 
+- Returned to cloud.gov’s standard web server package after it received a security update.
+
 # November 17, 2026 (Sprint 33.4)
 ## Added
 - **H4CC:** Added an Election Day banner for November 3rd.
