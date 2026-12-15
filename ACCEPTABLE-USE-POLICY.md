@@ -6,7 +6,7 @@ We encourage you to consume and use the API to discover new and innovative uses 
 This acceptable use policy sets out a list of acceptable and unacceptable conduct for using openFEC, in addition to the restrictions imposed by the [terms of service](https://github.com/fecgov/FEC/blob/master/TERMS-OF-SERVICE.md). If we believe a violation of the policy is deliberate, repeated or presents a credible risk of harm to other users, the API or any third parties, we may suspend or terminate your access. If there is any inconsistency between this acceptable use policy and the terms of service, the terms of service will take priority to the extent of the inconsistency. 
 
 ## Changes to this acceptable use policy 
-The FEC may update this acceptable use policy at any time. Updates will be made available on FEC.gov.
+The FEC may update this acceptable use policy at any time. Updates will be made by the posting of a revised version on this page.
 
 ## Acceptable and unacceptable conduct
 
@@ -28,5 +28,5 @@ The FEC may update this acceptable use policy at any time. Updates will be made 
 - create keys in bulk;
 - send unsolicited communications, promotions or advertisements, or spam;
 - send altered, deceptive or false source-identifying information, including "spoofing" or "phishing";
-- use campaign finance information disclosed on fec.gov or through openFEC, the FEC's API, for commercial purposes including, but not limited to training data for large language models, machine learning models or artificial intelligence models, including generative artificial intelligence models; or
+- use individual contributor information disclosed on fec.gov or through openFEC, the FEC's API, for soliciting contributions or commercial purposes including, but not limited to, training data for large language models, machine learning models or artificial intelligence models, including generative artificial intelligence models; or
 - authorize, permit, enable, induce or encourage any third party to do any of the above.
