@@ -39,4 +39,4 @@ This Agreement constitutes the entire Agreement between the FEC and you concerni
 Any disputes arising out of this Agreement and access to or use of the API shall be governed by federal law.
 
 ## No waiver of rights
-The FEC's failure to exercise or enforce any right or provision of this Agreement shall not constitute waiver of such right or provision,
+The FEC's failure to exercise or enforce any right or provision of this Agreement shall not constitute waiver of such right or provision.
